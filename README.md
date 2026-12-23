@@ -18,40 +18,29 @@ I'm a developer who's also good at design. I write the server, the smart contrac
 
 ## Six products in eight weeks
 
-Tap any of them to see the code.
+The moving cards open the code. The ones beside them open the live product.
 
 <p align="center">
   <a href="https://github.com/esteexbt/grevit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/grevit-still.webp"><img src="assets/grevit.webp" width="49%" alt="Grevit. Get paid while people watch."></picture></a>
+  <a href="https://grevitapp.com"><picture><source media="(max-width: 600px)" srcset="assets/grevit-about-phone.webp"><img src="assets/grevit-about.webp" width="49%" alt="Grevit pays one cent at a time as views come in. Crash it mid-payment and nobody gets paid twice. Built with Node.js, SQLite and Fiber Network."></picture></a>
+  <a href="https://www.gooplabb.com"><picture><source media="(max-width: 600px)" srcset="assets/gooplabb-about-phone.webp"><img src="assets/gooplabb-about.webp" width="49%" alt="Gooplabb reads a token's whole life on-chain and names what killed it. Bots can ask through its API. Built with TypeScript, Next.js and Solana."></picture></a>
   <a href="https://github.com/esteexbt/gooplabb"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/gooplabb-still.webp"><img src="assets/gooplabb.webp" width="49%" alt="Gooplabb. How did this token die?"></picture></a>
   <a href="https://github.com/esteexbt/zeello"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/zeello-still.webp"><img src="assets/zeello.webp" width="49%" alt="Zeello. Know the device before you pay."></picture></a>
+  <a href="https://zeello.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/zeello-about-phone.webp"><img src="assets/zeello-about.webp" width="49%" alt="Zeello reads the real chip inside a used phone or laptop. Nothing leaves the device. Built with JavaScript, WebGL and Web Audio."></picture></a>
+  <a href="https://sealedhq.onrender.com"><picture><source media="(max-width: 600px)" srcset="assets/sealed-about-phone.webp"><img src="assets/sealed-about.webp" width="49%" alt="Sealed holds the client's money first, then unlocks the files the moment it's paid. Built with TypeScript, Next.js and PayPal."></picture></a>
   <a href="https://github.com/esteexbt/sealed"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sealed-still.webp"><img src="assets/sealed.webp" width="49%" alt="Sealed. Your work stays sealed until you're paid."></picture></a>
   <a href="https://github.com/esteexbt/handoff"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/handoff-still.webp"><img src="assets/handoff.webp" width="49%" alt="Handoff. Your AI agent says done. Handoff makes it prove it."></picture></a>
+  <a href="https://handoff.stanleychimbuzor.workers.dev"><picture><source media="(max-width: 600px)" srcset="assets/handoff-about-phone.webp"><img src="assets/handoff-about.webp" width="49%" alt="Handoff tests what your coding agent built in a real browser and sends the bugs back until they're fixed. Built with Node.js, Chrome and Claude Code."></picture></a>
+  <a href="https://github.com/esteexbt/veetag"><picture><source media="(max-width: 600px)" srcset="assets/veetag-about-phone.webp"><img src="assets/veetag-about.webp" width="49%" alt="Veetag locks the reward in a contract nobody can touch, not even me. Being built now with Rust, Stellar and Preact."></picture></a>
   <a href="https://github.com/esteexbt/veetag"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/veetag-still.webp"><img src="assets/veetag.webp" width="49%" alt="Veetag. Tag it for free. Pay only when it comes back."></picture></a>
 </p>
 
-**Grevit** · [Live](https://grevitapp.com)&nbsp;·&nbsp;[Video](https://youtu.be/wInYoMPtfG8)<br>
-Locks campaign money and pays creators one cent at a time as views come in. A crash in the middle of a payment never pays anyone twice.<br>
-<sub>Node.js, SQLite, Fiber Network. Zero packages.</sub>
-
-**Gooplabb** · [Live](https://www.gooplabb.com)&nbsp;·&nbsp;[Video](https://youtu.be/_j8pH9f525Y)<br>
-Reads a token's whole life on-chain and names what killed it. Trading bots get the same answer from a public API.<br>
-<sub>TypeScript, Next.js, Solana, CoinGecko API</sub>
-
-**Zeello** · [Live](https://zeello.vercel.app)<br>
-Reads the real chip inside a used phone or laptop from the browser and catches fakes. Nothing leaves the device.<br>
-<sub>JavaScript, WebGL, Web Audio. Zero packages.</sub>
-
-**Sealed** · [Live](https://sealedhq.onrender.com)&nbsp;·&nbsp;[Video](https://youtu.be/mc9wJs3TSCE)<br>
-Holds a client's payment and only releases the files once the money is captured. An AI agent chases the late ones.<br>
-<sub>TypeScript, Next.js, PayPal, Vercel AI SDK</sub>
-
-**Handoff** · [Live](https://handoff.stanleychimbuzor.workers.dev)&nbsp;·&nbsp;[Video](https://youtu.be/_quUkyEsaW0)<br>
-Tests what a coding agent built in a real browser and sends the bugs back until they're fixed.<br>
-<sub>Node.js CLI, Kane CLI, Claude Code hooks. Zero packages.</sub>
-
-**Veetag** · Building it now<br>
-Locks a reward for a lost item in a contract that nobody can touch, not even me.<br>
-<sub>Rust, Stellar smart contracts, TypeScript, Preact</sub>
+<p align="center">
+  <a href="https://youtu.be/wInYoMPtfG8"><img src="assets/btn-demo-grevit.png" height="40" alt="Grevit demo video"></a>
+  <a href="https://youtu.be/_j8pH9f525Y"><img src="assets/btn-demo-gooplabb.png" height="40" alt="Gooplabb demo video"></a>
+  <a href="https://youtu.be/mc9wJs3TSCE"><img src="assets/btn-demo-sealed.png" height="40" alt="Sealed demo video"></a>
+  <a href="https://youtu.be/_quUkyEsaW0"><img src="assets/btn-demo-handoff.png" height="40" alt="Handoff demo video"></a>
+</p>
 
 <br>
 
